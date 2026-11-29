@@ -1,6 +1,6 @@
-# A Random Website
+# My Portfolio Website
 
-My very first website, built as a way of getting back into coding. It's a personal portfolio page about me, made with plain HTML and CSS, and it marks the start of my web development journey.
+My very first website, built as a way of getting back into coding. It's a personal portfolio page about me, made with plain HTML CSS,And JavaScript and it marks the start of my web development journey.
 
 ## About
 
